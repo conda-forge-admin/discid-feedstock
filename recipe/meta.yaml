@@ -1,5 +1,5 @@
 {% set name = "discid" %}
-{% set version = "1.4.0" %}
+{% set version = "1.4.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/discid-{{ version }}.tar.gz
-  sha256: 50fd3db445caeb44b9f7763777ed49688c3cf4633da99d340c25b919496ba8b5
+  sha256: 1410b8f2699c6ed063e2857562e0e1e3eef1ce5b4bdd7eb6a911500068f83184
 
 build:
   noarch: python
